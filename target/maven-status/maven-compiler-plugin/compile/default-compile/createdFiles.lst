@@ -1,9 +1,0 @@
-com/smartsort/service/ContentExtractorService.class
-com/smartsort/service/FileWatcherService.class
-com/smartsort/entity/FileHistory.class
-com/smartsort/controller/SettingsController.class
-com/smartsort/service/FileOrganizerService.class
-com/smartsort/repository/FileHistoryRepository.class
-com/smartsort/TidyFilesAiApplication.class
-com/smartsort/controller/DashboardController.class
-com/smartsort/service/ClassifierService.class
