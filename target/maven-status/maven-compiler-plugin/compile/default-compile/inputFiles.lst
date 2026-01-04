@@ -1,0 +1,9 @@
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/TidyFilesAiApplication.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/controller/DashboardController.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/controller/SettingsController.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/entity/FileHistory.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/repository/FileHistoryRepository.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/service/ClassifierService.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/service/ContentExtractorService.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/service/FileOrganizerService.java
+/Users/qian/project/TidyFilesAI/src/main/java/com/smartsort/service/FileWatcherService.java
